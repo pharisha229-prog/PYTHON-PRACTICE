@@ -1,0 +1,8 @@
+_mark1=input("Enter mark:")
+_mark2=input("Enter another mark:")
+mark1=float(_mark1)
+mark2=float(_mark2)
+print(mark1)
+print(mark2)
+print(type(mark1))
+print(type(mark2))
