@@ -1,0 +1,8 @@
+mark1=int(input("Enter f1:"))
+mark2=int(input("Enter f2:"))
+print(mark1==mark2)
+print(mark1!=mark2)
+print(mark1>mark2)
+print(mark1<mark2)
+print(mark1>=mark2)
+print(mark1<=mark2)
